@@ -1,0 +1,8 @@
+class rabbitbank:
+    def __init__(self, name, carrot):
+        self.name = name
+        self.__balance__carrot = carrot
+    def show_balance(self):
+        print(f"{self.name} has {self.__balance__carrot} carrots in the bank.")
+ob = rabbitbank("kavya", 1000000)
+ob.show_balance()
