@@ -1,0 +1,21 @@
+# Importing the abstract base class module
+from abc import ABC, abstractmethod
+
+
+class Absclass(ABC):
+    def print(self, hello):
+        print("Passed value is : ", hello)
+
+    @abstractmethod
+    def my_method(self):
+        print("This is an abstract method. Subclasses must implement this method.")
+
+
+class test_class(Absclass):
+    def my_method(self):
+        print("This is the implementation of the abstract method in the subclass.")
+
+
+test_obj = test_class()
+test_obj.my_method()
+test_obj.print(100)
