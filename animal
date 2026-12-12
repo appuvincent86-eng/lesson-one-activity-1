@@ -1,0 +1,23 @@
+from abc import ABC, abstractmethod
+
+class Animal(ABC):
+
+    def move(self):
+        pass
+
+class human(Animal):
+        def move(self):
+            print("I can walk and run")
+class bat(Animal):
+        def move(self):
+            print("I can fly")
+class fish(Animal):
+        def move(self):
+            print("I can swim")
+
+R = human()
+R.move()
+S = bat()
+S.move()
+T = fish()
+T.move()
